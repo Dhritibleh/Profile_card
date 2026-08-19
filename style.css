@@ -1,0 +1,133 @@
+/* 1. Global Reset & Page Alignment */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Segoe UI', system-ui, sans-serif;
+  background-color: #f3f4f6;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+/* 2. Box Model & Card Container */
+.profile-card {
+  background-color: #ffffff;
+  width: 320px;
+  padding: 32px 24px;
+  border-radius: 16px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+  text-align: center;
+}
+
+/* 3. Image Styling */
+.avatar {
+  width: 96px;
+  height: 96px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 4px solid #e0e7ff;
+  margin-bottom: 16px;
+}
+
+/* 4. Typography & Spacing */
+.name {
+  font-size: 1.25rem;
+  color: #1f2937;
+  margin-bottom: 4px;
+}
+
+.title {
+  font-size: 0.875rem;
+  color: #dd84fe;
+  font-weight: 600;
+  margin-bottom: 12px;
+}
+
+.bio {
+  font-size: 0.875rem;
+  color: #6b7280;
+  line-height: 1.5;
+  margin-bottom: 20px;
+}
+
+/* 5. Flexbox: Skill Badges */
+.skills {
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin-bottom: 24px;
+}
+
+.badge {
+  background-color: #f3f4f6;
+  color: #374151;
+  font-size: 0.75rem;
+  font-weight: 600;
+  padding: 4px 12px;
+  border-radius: 20px;
+}
+
+/* 6. Flexbox & Interactivity: Buttons */
+.actions {
+  display: flex;
+  gap: 12px;
+}
+
+.btn {
+  flex: 1;
+  text-decoration: none;
+  font-size: 0.875rem;
+  font-weight: 600;
+  padding: 10px 16px;
+  border-radius: 8px;
+  transition: all 0.2s ease-in-out;
+}
+
+.btn-primary {
+  background-color: #a817dd;
+  color: #ffffff;
+}
+
+.btn-primary:hover {
+  background-color: #c026f3;
+  transform: translateY(-2px);
+}
+
+.btn-secondary {
+  background-color: #a817dd;
+  color: #ffffff;
+  border: 1px solid #d1d5db;
+}
+
+.btn-secondary:hover {
+  background-color: #c026f3;
+  border-color: #ffffff;
+  transform: translateY(-2px);
+}
+
+.avatar-container {
+  position: relative;
+  display: inline-block;
+}
+
+.status-dot {
+  position: absolute;
+
+  width: 18px;
+  height: 18px;
+
+  background-color: #22c55e;
+
+  border: 3px solid white;
+
+  border-radius: 50%;
+
+  bottom: 16px;
+  right: 2px;
+}
