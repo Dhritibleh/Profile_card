@@ -1,0 +1,5 @@
+COUNT() – Counts the total number of students/records in the table.
+AVG() – Calculates the average CGPA of all students.
+MAX() – Finds the highest CGPA among the students.
+MIN() – Finds the lowest CGPA among the students.
+SUM() – Calculates the total of all CGPA values.
